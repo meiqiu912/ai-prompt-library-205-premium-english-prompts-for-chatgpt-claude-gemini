@@ -1,62 +1,37 @@
-# 🧠 AI Prompt Library — 205 Premium English Prompts for ChatGPT, Claude & Gemini
+# AI Prompt Library 📚
 
-> **Stop wasting hours on trial-and-error prompting.**
-> Get 205 battle-tested, copy-paste prompts that make your AI output 10x sharper — in seconds, not hours.
+**205 premium English prompts across 12 categories** — copy-paste ready for ChatGPT, Claude, and Gemini.
 
-![Prompts](https://img.shields.io/badge/prompts-205-brightgreen) ![Categories](https://img.shields.io/badge/categories-12-blue) ![Format](https://img.shields.io/badge/format-PDF-orange) ![Use](https://img.shields.io/badge/works_with-ChatGPT%20%7C%20Claude%20%7C%20Gemini-blue)
+Tired of AI outputs that read like a robot wrote them? The problem isn't the AI — it's the prompt. This library gives you battle-tested English prompts that produce **natural, native-sounding, context-aware** results.
 
----
+## 📦 What's Inside
 
-## The Problem 😩
+| Category | Examples |
+|---|---|
+| ✉️ Email Writing | cold outreach, follow-ups, payment reminders, apologies |
+| 📢 Marketing Copy | product descriptions, ad headlines, landing pages |
+| 📝 Blog & Writing | outlines, long-form, rewriting, tone adjustment |
+| 🎓 Academic & Study | essay polishing, abstracts, English conversation practice |
+| 💼 Workplace | weekly reports, meeting notes, LinkedIn, resume optimization |
+| 🛠️ Coding | code comments, refactoring, explaining complex code |
+| 📊 Data & More | analysis, translation, localization, social media, ideation |
 
-You type *"write me a blog post"* into ChatGPT… and get back generic, forgettable, soulless text.
+Each prompt includes: **use case + prompt template + replaceable placeholders** — zero learning curve.
 
-You try again with a slightly different prompt… another 20 minutes gone.
+## 🎯 Who It's For
 
-**Sound familiar?** The problem isn't your AI — it's your prompts. 90% of people use lazy prompts and get lazy output.
+Freelancers, content creators, developers, marketers, students — anyone who uses AI daily and wants better output in less time.
 
-## The Solution ✅
+## ✅ Compatibility
 
-The **AI Prompt Library** is a 29-page PDF with **205 professionally engineered prompts**, each one designed to unlock the full capability of modern LLMs.
+Works with ChatGPT, Claude, Gemini, and most LLM-based tools.
 
-Every prompt includes:
-- 🎯 **A copy-paste template** — works immediately, zero setup
-- 🔧 **Customization parameters** — swap in your topic, tone, audience
-- 📊 **Expected output quality** — so you know exactly what to ask for
+## 📥 Get the Full PDF
 
-## What's Inside 📚
+Full 205-prompt PDF (29 pages) — **¥19.9 one-time purchase, lifetime access, free future upgrades**:
+👉 http://82.157.101.183:8088/图灵/web/
 
-| # | Category | Example Use |
-|---|----------|-------------|
-| 1 | ✍️ Writing | Blog posts, essays, storytelling with a defined voice |
-| 2 | 📣 Marketing | Ad copy, email sequences, social content that converts |
-| 3 | 💻 Coding | Refactoring, debugging, architecture, code review |
-| 4 | 💼 Business | Strategy, pricing, proposals, client communication |
-| 5 | 🎓 Learning | Explain-like-I'm-5, Socratic tutoring, spaced repetition |
-| 6 | ⚡ Productivity | Meeting notes, task planning, inbox zero |
-| 7 | 🎭 Role Play | Expert personas, simulations, scenario training |
-| 8 | 📊 Data Analysis | Insight extraction, report generation, visualization specs |
-| 9 | 🌍 Translation | Nuanced translation with style preservation |
-| 10 | ✨ Creative | Brainstorming, ideation, world-building |
-| 11 | 🧪 Critical Thinking | Deep analysis, argument evaluation, decision frameworks |
-| 12 | 💰 Sales | Cold outreach, objection handling, closing scripts |
-
-## Free Sample 🎁
-
-Here's a taste of what's inside — **the "Sharp Blog Post" prompt template**:
-
-> *"You are a senior content strategist at a top media company. Write a blog post on **[TOPIC]** for an audience of **[AUDIENCE]**. Use a **[TONE]** voice. Structure: a hook in the first 50 words, one core insight per section, and a memorable takeaway. Keep it under 800 words, with short paragraphs and subheadings for skimmability."*
-
-See the difference? That's the level of engineering behind all 205 prompts.
-
-## Get the Full Library 🚀
-
-The complete **205-prompt PDF** (12 categories, 29 pages) is available for a one-time payment of **$9.9 / ¥29** — less than the cost of one hour of trial-and-error.
-
-👉 **[Get Instant Access →](http://82.157.101.183:8088/图灵/web/)**
-
-*Instant download. Works with ChatGPT, Claude, Gemini, and any LLM.*
+*Payment via Alipay. PDF delivered to your email within 24 hours.*
 
 ---
-
-⭐ If this library helps you, **star this repo** and share it with a friend who's still writing lazy prompts. It's the fastest way to help them save hours too.
+⭐ Star this repo if you find it useful. Free sample prompts available in the guide above.
